@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Золотой осколок тени в центре -->
+    <path
+        android:fillColor="#d9ac56"
+        android:pathData="M54,24 L70,54 L54,84 L38,54 Z" />
+    <path
+        android:fillColor="#a97ee6"
+        android:pathData="M54,32 L63,54 L54,76 L45,54 Z" />
+    <path
+        android:fillColor="#f6e1ad"
+        android:pathData="M54,32 L54,76 L45,54 Z" />
+    <!-- Тонкие рунные лучи -->
+    <path
+        android:strokeColor="#d9ac56"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,34 L42,42 M74,34 L66,42 M34,74 L42,66 M74,74 L66,66" />
+</vector>
